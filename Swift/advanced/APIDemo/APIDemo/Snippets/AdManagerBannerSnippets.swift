@@ -134,10 +134,6 @@ private class AdManagerBannerSnippets: UIViewController, AppEventDelegate, Banne
     print("Banner ad will present screen.")
   }
 
-  func bannerViewWillDismissScreen(_ bannerView: BannerView) {
-    print("Banner ad will dismiss screen.")
-  }
-
   func bannerViewDidDismissScreen(_ bannerView: BannerView) {
     print("Banner ad did dismiss screen.")
   }

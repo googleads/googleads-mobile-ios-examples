@@ -331,10 +331,6 @@ typedef NS_ENUM(NSInteger, GameState) {
   NSLog(@"%s called", __PRETTY_FUNCTION__);
 }
 
-- (void)adWillDismissFullScreenContent:(id<GADFullScreenPresentingAd>)ad {
-  NSLog(@"%s called", __PRETTY_FUNCTION__);
-}
-
 - (void)adDidDismissFullScreenContent:(id<GADFullScreenPresentingAd>)ad {
   NSLog(@"%s called", __PRETTY_FUNCTION__);
   // Clear the rewarded ad.

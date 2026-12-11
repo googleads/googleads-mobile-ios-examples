@@ -49,10 +49,6 @@ private class SwipeableInterstitialSnippets: NSObject, SwipeableInterstitialAdDe
     print("Ad will present full screen view.")
   }
 
-  func swipeableInterstitialAdWillDismissScreen(_ ad: SwipeableInterstitialAd) {
-    print("Ad will dismiss full screen view.")
-  }
-
   func swipeableInterstitialAdDidDismissScreen(_ ad: SwipeableInterstitialAd) {
     print("Ad dismissed full screen view.")
   }

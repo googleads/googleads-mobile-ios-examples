@@ -95,10 +95,6 @@ private class RewardedInterstitialAdSnippets: UIViewController, FullScreenConten
     print("\(#function) called.")
   }
 
-  func adWillDismissFullScreenContent(_ ad: FullScreenPresentingAd) {
-    print("\(#function) called.")
-  }
-
   func adDidDismissFullScreenContent(_ ad: FullScreenPresentingAd) {
     print("\(#function) called.")
     // Clear the rewarded interstitial ad.
