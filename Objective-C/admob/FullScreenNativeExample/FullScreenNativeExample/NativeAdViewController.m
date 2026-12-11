@@ -125,10 +125,6 @@
   NSLog(@"%s", __PRETTY_FUNCTION__);
 }
 
-- (void)nativeAdWillDismissScreen:(GADNativeAd *)nativeAd {
-  NSLog(@"%s", __PRETTY_FUNCTION__);
-}
-
 - (void)nativeAdDidDismissScreen:(GADNativeAd *)nativeAd {
   NSLog(@"%s", __PRETTY_FUNCTION__);
 }

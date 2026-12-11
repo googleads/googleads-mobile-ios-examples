@@ -473,11 +473,6 @@ static NSString *const kAdCellID = @"AdCell";
   NSLog(@"Ad will present screen.");
 }
 
-- (void)swipeableInterstitialAdWillDismissScreen:
-    (GADSwipeableInterstitialAd *)ad {
-  NSLog(@"Ad will dismiss screen.");
-}
-
 - (void)swipeableInterstitialAdDidDismissScreen:(GADSwipeableInterstitialAd *)ad {
   NSLog(@"Ad did dismiss screen.");
   [self checkScreenHoldOnReturn];

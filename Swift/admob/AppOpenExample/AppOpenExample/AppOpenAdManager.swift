@@ -125,10 +125,6 @@ extension AppOpenAdManager: FullScreenContentDelegate {
     print("App open ad recorded a click.")
   }
 
-  func adWillDismissFullScreenContent(_ ad: FullScreenPresentingAd) {
-    print("App open ad will be dismissed.")
-  }
-
   func adWillPresentFullScreenContent(_ ad: FullScreenPresentingAd) {
     print("App open ad will be presented.")
   }

@@ -130,10 +130,6 @@
   NSLog(@"Picture-in-Picture ad will present screen.");
 }
 
-- (void)pictureInPictureAdWillDismissScreen:(GADPictureInPictureAd *)pictureInPictureAd {
-  NSLog(@"Picture-in-Picture ad will dismiss screen.");
-}
-
 - (void)pictureInPictureAdDidDismissScreen:(GADPictureInPictureAd *)pictureInPictureAd {
   NSLog(@"Picture-in-Picture ad dismissed screen.");
 }

@@ -152,10 +152,6 @@ class SwipeableFeedViewModel:
     print("Ad will present screen.")
   }
 
-  func swipeableInterstitialAdWillDismissScreen(_ ad: SwipeableInterstitialAd) {
-    print("Ad will dismiss screen.")
-  }
-
   func swipeableInterstitialAdDidDismissScreen(_ ad: SwipeableInterstitialAd) {
     print("Ad did dismiss screen.")
     checkScreenHold()

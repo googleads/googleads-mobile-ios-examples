@@ -315,10 +315,6 @@ static const NSInteger kGameLength = 5;
   NSLog(@"%s called", __PRETTY_FUNCTION__);
 }
 
-- (void)adWillDismissFullScreenContent:(id<GADFullScreenPresentingAd>)ad {
-  NSLog(@"%s called", __PRETTY_FUNCTION__);
-}
-
 - (void)adDidDismissFullScreenContent:(id<GADFullScreenPresentingAd>)ad {
   NSLog(@"%s called", __PRETTY_FUNCTION__);
   // Clear the interstitial ad.

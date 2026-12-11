@@ -53,11 +53,6 @@ class AdMobAdDelegateViewController: UIViewController, BannerViewDelegate {
     print(#function)
   }
 
-  // Called just before dismissing a full screen view.
-  func bannerViewWillDismissScreen(_ bannerView: BannerView) {
-    print(#function)
-  }
-
   // Called just after dismissing a full screen view.
   func bannerViewDidDismissScreen(_ bannerView: BannerView) {
     print(#function)

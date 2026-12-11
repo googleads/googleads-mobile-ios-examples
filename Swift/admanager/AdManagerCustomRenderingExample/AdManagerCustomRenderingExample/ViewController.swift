@@ -374,10 +374,6 @@ extension ViewController: @preconcurrency NativeAdDelegate {
     print("\(#function) called")
   }
 
-  func nativeAdWillDismissScreen(_ nativeAd: NativeAd) {
-    print("\(#function) called")
-  }
-
   func nativeAdDidDismissScreen(_ nativeAd: NativeAd) {
     print("\(#function) called")
   }
