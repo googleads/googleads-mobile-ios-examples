@@ -121,10 +121,6 @@ static NSString *const kTestAdUnitID = @"ca-app-pub-3940256099942544/2435281174"
   NSLog(@"bannerViewWillPresentScreen");
 }
 
-- (void)bannerViewWillDismissScreen:(GADBannerView *)bannerView {
-  NSLog(@"bannerViewWillDismissScreen");
-}
-
 - (void)bannerViewDidDismissScreen:(GADBannerView *)bannerView {
   NSLog(@"bannerViewDidDismissScreen");
 }

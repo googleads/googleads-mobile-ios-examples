@@ -130,10 +130,6 @@ class ViewController: UIViewController, BannerViewDelegate {
     print(#function)
   }
 
-  func bannerViewWillDismissScreen(_ bannerView: BannerView) {
-    print(#function)
-  }
-
   func bannerViewDidDismissScreen(_ bannerView: BannerView) {
     print(#function)
   }

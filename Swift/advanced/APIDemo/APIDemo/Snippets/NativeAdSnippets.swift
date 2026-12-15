@@ -185,10 +185,6 @@ extension NativeAdSnippets: NativeAdDelegate {
     // The native ad will present a full screen view.
   }
 
-  func nativeAdWillDismissScreen(_ nativeAd: NativeAd) {
-    // The native ad will dismiss a full screen view.
-  }
-
   func nativeAdDidDismissScreen(_ nativeAd: NativeAd) {
     // The native ad did dismiss a full screen view.
   }
@@ -207,10 +203,6 @@ extension NativeAdSnippets: CustomNativeAdDelegate {
 
   func customNativeAdDidRecordClick(_ nativeAd: CustomNativeAd) {
     // The custom native ad was clicked on.
-  }
-
-  func customNativeAdWillDismissScreen(_ nativeAd: CustomNativeAd) {
-    // The custom native ad will dismiss a full screen view.
   }
 
   func customNativeAdDidDismissScreen(_ nativeAd: CustomNativeAd) {

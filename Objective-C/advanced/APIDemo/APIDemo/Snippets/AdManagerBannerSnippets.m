@@ -144,10 +144,6 @@ static NSString *const kTestAdUnitID = @"/21775744923/example/adaptive-banner";
   NSLog(@"bannerViewWillPresentScreen");
 }
 
-- (void)bannerViewWillDismissScreen:(GAMBannerView *)bannerView {
-  NSLog(@"bannerViewWillDismissScreen");
-}
-
 - (void)bannerViewDidDismissScreen:(GAMBannerView *)bannerView {
   NSLog(@"bannerViewDidDismissScreen");
 }

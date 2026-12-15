@@ -147,10 +147,6 @@
   NSLog(@"bannerViewWillPresentScreen");
 }
 
-- (void)bannerViewWillDismissScreen:(GADBannerView *)bannerView {
-  NSLog(@"bannerViewWillDismissScreen");
-}
-
 - (void)bannerViewDidDismissScreen:(GADBannerView *)bannerView {
   NSLog(@"bannerViewDidDismissScreen");
 }

@@ -66,11 +66,6 @@
   NSLog(@"%s", __PRETTY_FUNCTION__);
 }
 
-// Called just before dismissing a full screen view.
-- (void)adViewWillDismissScreen:(GADBannerView *)bannerView {
-  NSLog(@"%s", __PRETTY_FUNCTION__);
-}
-
 // Called just after dismissing a full screen view.
 - (void)adViewDidDismissScreen:(GADBannerView *)bannerView {
   NSLog(@"%s", __PRETTY_FUNCTION__);

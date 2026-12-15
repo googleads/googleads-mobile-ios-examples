@@ -106,10 +106,6 @@ final class PictureInPictureAdManager: NSObject, PictureInPictureAdDelegate {
     print("Picture-in-Picture ad will present screen.")
   }
 
-  func pictureInPictureAdWillDismissScreen(_ pictureInPictureAd: PictureInPictureAd) {
-    print("Picture-in-Picture ad will dismiss screen.")
-  }
-
   func pictureInPictureAdDidDismissScreen(_ pictureInPictureAd: PictureInPictureAd) {
     print("Picture-in-Picture ad dismissed screen.")
   }

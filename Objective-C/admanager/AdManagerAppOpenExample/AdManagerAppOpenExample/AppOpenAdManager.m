@@ -139,10 +139,6 @@ static const NSInteger kTimeoutInterval = 4;
   NSLog(@"App open ad will be presented.");
 }
 
-- (void)adWillDismissFullScreenContent:(nonnull id<GADFullScreenPresentingAd>)ad {
-  NSLog(@"App open ad will be dismissed.");
-}
-
 - (void)adDidDismissFullScreenContent:(nonnull id<GADFullScreenPresentingAd>)ad {
   NSLog(@"App open ad was dismissed.");
   self.appOpenAd = nil;

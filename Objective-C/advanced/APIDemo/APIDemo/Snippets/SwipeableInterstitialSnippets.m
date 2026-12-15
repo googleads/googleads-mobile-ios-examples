@@ -77,10 +77,6 @@ static NSString *const kAdUnitID = @"ca-app-pub-3940256099942544/2737863066";
   NSLog(@"Ad will present full screen view.");
 }
 
-- (void)swipeableInterstitialAdWillDismissScreen:(GADSwipeableInterstitialAd *)ad {
-  NSLog(@"Ad will dismiss full screen view.");
-}
-
 - (void)swipeableInterstitialAdDidDismissScreen:(GADSwipeableInterstitialAd *)ad {
   NSLog(@"Ad dismissed full screen view.");
 }

@@ -118,10 +118,6 @@ static NSString *const adManagerAdUnitID = @"/21775744923/example/rewarded-inter
   NSLog(@"%s called", __PRETTY_FUNCTION__);
 }
 
-- (void)adWillDismissFullScreenContent:(id<GADFullScreenPresentingAd>)ad {
-  NSLog(@"%s called", __PRETTY_FUNCTION__);
-}
-
 - (void)adDidDismissFullScreenContent:(id<GADFullScreenPresentingAd>)ad {
   NSLog(@"%s called", __PRETTY_FUNCTION__);
   // Clear the rewarded interstitial ad.

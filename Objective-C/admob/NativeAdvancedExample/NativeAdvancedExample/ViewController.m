@@ -292,10 +292,6 @@ static NSString *const TestAdUnit = @"ca-app-pub-3940256099942544/3986624511";
   NSLog(@"%s", __PRETTY_FUNCTION__);
 }
 
-- (void)nativeAdWillDismissScreen:(GADNativeAd *)nativeAd {
-  NSLog(@"%s", __PRETTY_FUNCTION__);
-}
-
 - (void)nativeAdDidDismissScreen:(GADNativeAd *)nativeAd {
   NSLog(@"%s", __PRETTY_FUNCTION__);
 }

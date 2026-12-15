@@ -195,10 +195,6 @@ static NSString *const kNativeAdUnitID = @"ca-app-pub-3940256099942544/398662451
   // The native ad will present a full screen view.
 }
 
-- (void)nativeAdWillDismissScreen:(GADNativeAd *)nativeAd {
-  // The native ad will dismiss a full screen view.
-}
-
 - (void)nativeAdDidDismissScreen:(GADNativeAd *)nativeAd {
   // The native ad did dismiss a full screen view.
 }
@@ -217,10 +213,6 @@ static NSString *const kNativeAdUnitID = @"ca-app-pub-3940256099942544/398662451
 
 - (void)customNativeAdDidRecordClick:(GADCustomNativeAd *)customNativeAd {
   // The custom native ad was clicked on.
-}
-
-- (void)customNativeAdWillDismissScreen:(GADCustomNativeAd *)customNativeAd {
-  // The custom native ad will dismiss a full screen view.
 }
 
 - (void)customNativeAdDidDismissScreen:(GADCustomNativeAd *)customNativeAd {
