@@ -37,36 +37,6 @@
 
                   self.rewardedAd = rewardedAd;
                   self.rewardedAd.fullScreenContentDelegate = self;
-
-                  // Get the ad unit ID.
-                  NSString *adUnitID = rewardedAd.adUnitID;
-                  NSLog(@"Ad unit ID: %@", adUnitID);
-
-                  // Get the response info.
-                  GADResponseInfo *responseInfo = rewardedAd.responseInfo;
-                  GADAdNetworkResponseInfo *loadedAdNetworkResponseInfo =
-                      responseInfo.loadedAdNetworkResponseInfo;
-
-                  // Accessing network info properties
-                  NSString *adSourceID = loadedAdNetworkResponseInfo.adSourceID;
-                  NSString *adSourceInstanceID = loadedAdNetworkResponseInfo.adSourceInstanceID;
-                  NSString *adSourceInstanceName = loadedAdNetworkResponseInfo.adSourceInstanceName;
-                  NSString *adSourceName = loadedAdNetworkResponseInfo.adSourceName;
-
-                  NSLog(@"Ad source ID: %@", adSourceID);
-                  NSLog(@"Ad source instance ID: %@", adSourceInstanceID);
-                  NSLog(@"Ad source instance name: %@", adSourceInstanceName);
-                  NSLog(@"Ad source name: %@", adSourceName);
-
-                  // Get the extras info.
-                  NSDictionary<NSString *, id> *extras = responseInfo.extrasDictionary;
-                  NSString *mediationGroupName = extras[@"mediation_group_name"];
-                  NSString *mediationABTestName = extras[@"mediation_ab_test_name"];
-                  NSString *mediationABTestVariant = extras[@"mediation_ab_test_variant"];
-
-                  NSLog(@"Mediation group name: %@", mediationGroupName);
-                  NSLog(@"Mediation AB test name: %@", mediationABTestName);
-                  NSLog(@"Mediation AB test variant: %@", mediationABTestVariant);
                 }];
 }
 
@@ -83,6 +53,39 @@
   GADAdValuePrecision precision = adValue.precision;
 
   NSLog(@"Ad paid event. Value: %@ %@, with precision: %ld.", value, currencyCode, (long)precision);
+
+  // Cast the ad to its concrete class to access adUnitID and responseInfo.
+  if (![ad isKindOfClass:[GADRewardedAd class]]) {
+    return;
+  }
+  GADRewardedAd *rewardedAd = (GADRewardedAd *)ad;
+
+  NSString *adUnitID = rewardedAd.adUnitID;
+  NSLog(@"Ad unit ID: %@", adUnitID);
+
+  GADResponseInfo *responseInfo = rewardedAd.responseInfo;
+  GADAdNetworkResponseInfo *loadedAdNetworkResponseInfo = responseInfo.loadedAdNetworkResponseInfo;
+
+  // Access network info properties.
+  NSString *adSourceID = loadedAdNetworkResponseInfo.adSourceID;
+  NSString *adSourceInstanceID = loadedAdNetworkResponseInfo.adSourceInstanceID;
+  NSString *adSourceInstanceName = loadedAdNetworkResponseInfo.adSourceInstanceName;
+  NSString *adSourceName = loadedAdNetworkResponseInfo.adSourceName;
+
+  NSLog(@"Ad source ID: %@", adSourceID);
+  NSLog(@"Ad source instance ID: %@", adSourceInstanceID);
+  NSLog(@"Ad source instance name: %@", adSourceInstanceName);
+  NSLog(@"Ad source name: %@", adSourceName);
+
+  // Get the extras info.
+  NSDictionary<NSString *, id> *extras = responseInfo.extrasDictionary;
+  NSString *mediationGroupName = extras[@"mediation_group_name"];
+  NSString *mediationABTestName = extras[@"mediation_ab_test_name"];
+  NSString *mediationABTestVariant = extras[@"mediation_ab_test_variant"];
+
+  NSLog(@"Mediation group name: %@", mediationGroupName);
+  NSLog(@"Mediation AB test name: %@", mediationABTestName);
+  NSLog(@"Mediation AB test variant: %@", mediationABTestVariant);
 }
 // [END get_impression_level_ad_revenue]
 
