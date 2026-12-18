@@ -124,10 +124,6 @@ final class SqueezebackAdManager: NSObject, SqueezebackAdDelegate {
     print("Squeezeback ad will present screen.")
   }
 
-  func squeezebackAdWillDismissScreen(_ squeezebackAd: SqueezebackAd) {
-    print("Squeezeback ad will dismiss screen.")
-  }
-
   func squeezebackAdDidDismissScreen(_ squeezebackAd: SqueezebackAd) {
     print("Squeezeback ad dismissed screen.")
   }
