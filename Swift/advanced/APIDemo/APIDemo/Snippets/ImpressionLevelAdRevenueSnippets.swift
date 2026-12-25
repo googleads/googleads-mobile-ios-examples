@@ -27,36 +27,6 @@ private class ImpressionLevelAdRevenueSnippets: NSObject, FullScreenContentDeleg
     do {
       rewardedAd = try await RewardedAd.load(with: adUnitID, request: Request())
       rewardedAd?.fullScreenContentDelegate = self
-
-      // Get the ad unit ID.
-      let adUnitID = self.rewardedAd?.adUnitID
-      print("Ad unit ID: \(String(describing: adUnitID))")
-
-      // Get the response info.
-      let responseInfo = self.rewardedAd?.responseInfo
-      let loadedAdNetworkResponseInfo = responseInfo?.loadedAdNetworkResponseInfo
-
-      // Accessing network info properties
-      let adSourceID = loadedAdNetworkResponseInfo?.adSourceID
-      let adSourceInstanceID = loadedAdNetworkResponseInfo?.adSourceInstanceID
-      let adSourceInstanceName = loadedAdNetworkResponseInfo?.adSourceInstanceName
-      let adSourceName = loadedAdNetworkResponseInfo?.adSourceName
-
-      print("Ad source ID: \(String(describing: adSourceID))")
-      print("Ad source instance ID: \(String(describing: adSourceInstanceID))")
-      print("Ad source instance name: \(String(describing: adSourceInstanceName))")
-      print("Ad source name: \(String(describing: adSourceName))")
-
-      // Get the extras info.
-      let extras = responseInfo?.extras
-      let mediationGroupName = extras?["mediation_group_name"]
-      let mediationABTestName = extras?["mediation_ab_test_name"]
-      let mediationABTestVariant = extras?["mediation_ab_test_variant"]
-
-      print("Mediation group name: \(String(describing: mediationGroupName))")
-      print("Mediation AB test name: \(String(describing: mediationABTestName))")
-      print("Mediation AB test variant: \(String(describing: mediationABTestVariant))")
-
     } catch {
       print("Failed to load rewarded ad with error: \(error.localizedDescription)")
     }
@@ -77,6 +47,36 @@ private class ImpressionLevelAdRevenueSnippets: NSObject, FullScreenContentDeleg
     print(
       "Ad paid event. Value: \(value) \(currencyCode), with precision: \(precision)."
     )
+
+    // Cast the ad to its concrete class to access adUnitID and responseInfo.
+    guard let rewardedAd = ad as? RewardedAd else { return }
+
+    let adUnitID = rewardedAd.adUnitID
+    print("Ad unit ID: \(adUnitID)")
+
+    let responseInfo = rewardedAd.responseInfo
+    let loadedAdNetworkResponseInfo = responseInfo.loadedAdNetworkResponseInfo
+
+    // Access network info properties.
+    let adSourceID = loadedAdNetworkResponseInfo?.adSourceID
+    let adSourceInstanceID = loadedAdNetworkResponseInfo?.adSourceInstanceID
+    let adSourceInstanceName = loadedAdNetworkResponseInfo?.adSourceInstanceName
+    let adSourceName = loadedAdNetworkResponseInfo?.adSourceName
+
+    print("Ad source ID: \(String(describing: adSourceID))")
+    print("Ad source instance ID: \(String(describing: adSourceInstanceID))")
+    print("Ad source instance name: \(String(describing: adSourceInstanceName))")
+    print("Ad source name: \(String(describing: adSourceName))")
+
+    // Get the extras info.
+    let extras = responseInfo.extras
+    let mediationGroupName = extras["mediation_group_name"]
+    let mediationABTestName = extras["mediation_ab_test_name"]
+    let mediationABTestVariant = extras["mediation_ab_test_variant"]
+
+    print("Mediation group name: \(String(describing: mediationGroupName))")
+    print("Mediation AB test name: \(String(describing: mediationABTestName))")
+    print("Mediation AB test variant: \(String(describing: mediationABTestVariant))")
   }
   // [END get_impression_level_ad_revenue]
 }
