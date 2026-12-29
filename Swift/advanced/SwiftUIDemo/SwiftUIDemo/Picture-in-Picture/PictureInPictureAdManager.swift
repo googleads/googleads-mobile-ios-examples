@@ -140,10 +140,6 @@ extension PictureInPictureAdManager: PictureInPictureAdDelegate {
     isPresentingScreen = true
   }
 
-  func pictureInPictureAdWillDismissScreen(_ pictureInPictureAd: PictureInPictureAd) {
-    print("Picture-in-Picture ad will dismiss screen.")
-  }
-
   func pictureInPictureAdDidDismissScreen(_ pictureInPictureAd: PictureInPictureAd) {
     // Ignore callbacks from a previously replaced or destroyed ad.
     guard pictureInPictureAd === pipAd else { return }
